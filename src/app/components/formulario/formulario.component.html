@@ -1,0 +1,28 @@
+<div class="form__container" *ngIf="formulario">
+    <form [formGroup]="formulario" novalidate>
+      <div class="form__group">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" formControlName="nombre" placeholder="Ingresa tu nombre" />
+      </div>
+  
+      <div class="form__group">
+        <label for="email">Email</label>
+        <input id="email" type="email" formControlName="email" placeholder="ejemplo@correo.com" />
+      </div>
+  
+      <div class="form__group">
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" type="tel" formControlName="telefeno" placeholder="123-456-7890" />
+      </div>
+  
+      <div class="form__group">
+        <label for="observaciones">Observaciones</label>
+        <textarea id="observaciones" formControlName="observaciones" placeholder="Escribe algo..."></textarea>
+      </div>
+  
+      <div class="form__actions">
+        <button type="submit" [disabled]="formulario.invalid">Enviar</button>
+      </div>
+    </form>
+  </div>
+  

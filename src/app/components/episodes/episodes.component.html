@@ -1,0 +1,58 @@
+<div class="filter__search">
+    <div class="search__container">
+      <div class="search__container--box">
+        
+        <div class="search__input">
+          <input 
+            [(ngModel)]="id"   
+            class="search__input--input" 
+            type="text" 
+            placeholder="Busca id"
+          />
+        </div>
+        <div class="search__button__container">
+          <div class="search__button--btn" (click)="searchEpisode()">
+            <div class="search__button--btn--text">Buscar</div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </div>
+  
+@if (episodes) {
+    <p-table [value]="episodes!" stripedRows [tableStyle]="{'min-width': '50rem'}">
+        <ng-template #header>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>number</th>
+                <th>Season</th>
+                <th>Airdate</th>
+                <th>ProdCode</th>
+                <th>Duration</th>
+               
+                
+               
+            </tr>
+        </ng-template>
+        <ng-template #body let-episode>
+            <tr>
+                <td>{{episode.id}}</td>
+                <td>{{episode.name}}</td>
+                <td>{{episode.number}}</td>
+                <td>{{episode.season.id}}</td>
+                <td>{{episode.airDate}}</td>
+                <td>{{episode.productionCode}}</td>
+                <td>{{episode.duration}}</td>
+                
+
+            </tr>
+        </ng-template>
+    </p-table>
+    
+
+   
+}
+
+   

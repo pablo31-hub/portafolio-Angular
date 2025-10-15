@@ -1,0 +1,28 @@
+<div class="detailcontainer" *ngIf="character">
+    <div class="buttoncontainer">
+        <div class="detailheader">
+            <div class="detailheader--txt">DETALLES</div>
+        </div>
+        <p-button
+         type="button" class="btn btn-danger btn-sm" (click)="close()">
+         <!-- Aqui se uso bootstrap para el boton de X -->
+         <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" fill="currentColor" class="bi bi-x-lg" viewBox="0 0 16 16">
+            <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+          </svg>
+          </p-button>
+    </div>
+
+    <div class="detailbody">
+        <div class="leftbox">
+            <img [src]="character.image" alt="{{ character.name }}" class="leftbox--img"/>
+
+        </div>
+        <div class="rightbox">
+            <div class="chardetail">Nombre: {{character.name}}</div>
+            <div class="chardetail">Estado: {{character.status}}</div>
+            <div class="chardetail">Especie: {{character.species}}</div>
+            <div class="chardetail">Género: {{character.gender}}</div>
+            <div class="chardetail">Created at: {{character.createdAt}}</div>
+        </div>
+    </div>
+</div>

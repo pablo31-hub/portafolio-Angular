@@ -1,0 +1,13 @@
+<div class="navcontainer">
+    <div class="navcontainer--left">
+        <div class="navlogo">
+            <img class="navlogo--img" [src]="getLogo()" (click)="navigateTo('main')"/>
+        </div>
+        <div class="navitem" (click)="navigateTo('characters')">Personajes</div>
+        <div class="navitem" (click)="navigateTo('episodes')">Episodios</div>
+        <div class="navitem" (click)="navigateTo('seasons')">seasons</div>
+        <div class="navitem"(click)="navigateTo('formulario')" >Sobre mí</div>
+    </div>
+    <div class="navcontainer--right">
+    </div>
+</div>
